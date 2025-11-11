@@ -31,7 +31,7 @@ function App() {
 
 
     <Routes>
-       <Route path="/" element={<RDP99></RDP99>}/>
+       {/* <Route path="/" element={<RDP99></RDP99>}/> */}
          <Route path="/home" element={<Home></Home>}/>
            <Route path="/vps" element={<VPSPage></VPSPage>}/>
            <Route path="/rdp" element={<RdpPage></RdpPage>}/>
