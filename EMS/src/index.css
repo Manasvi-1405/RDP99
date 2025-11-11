@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+.float-box {
+  right: -100px; /* start slightly off-screen */
+  font-size: 3rem;
+  animation: floatLeft 15s linear infinite;
+}
+
+
+
+/* Keyframes for right → left motion */
+@keyframes floatLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-120vw); /* move across entire viewport */
+  }
+}
